@@ -1,0 +1,10 @@
+results/
+data/
+.venv/
+__pycache__/
+*.pyc
+.env*
+*.duckdb*
+*.parquet
+*.csv
+.DS_Store
