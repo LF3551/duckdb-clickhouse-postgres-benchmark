@@ -1,0 +1,27 @@
+{
+  "dataset": {
+    "seed": 42,
+    "events_rows": 20000000,
+    "shards": 8,
+    "tenants_rows": 50000,
+    "parquet_compression": "ZSTD",
+    "row_group_size": 122880
+  },
+  "resources": {
+    "cpus": 4,
+    "memory_gb": 6,
+    "duckdb_memory_limit": "5GB"
+  },
+  "engines": {
+    "duckdb": "2.0.1",
+    "clickhouse_image": "clickhouse/clickhouse-server:26.11",
+    "postgres_image": "postgres:19-alpine",
+    "athena_region": "ap-northeast-1",
+    "athena_engines": [
+      "DuckDB",
+      "Athena engine version 3"
+    ]
+  },
+  "runs_per_query": 4,
+  "warmup_runs": 1
+}
